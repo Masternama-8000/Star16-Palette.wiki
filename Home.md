@@ -28,3 +28,10 @@ Welcome to the **Star16 Palette**. This is **15 Palettes**. I created palettes.
 | Slimy Slime dark violet        |13            |
 | Light Pink                     |14            |
 | Light White                    |15            |
+
+#
+
+![](https://i.ibb.co/SPs7V2g/star.gif)
+
+Source Code: [Star16 Palette](https://github.com/Masternama-8000/Star16-Palette)
+
