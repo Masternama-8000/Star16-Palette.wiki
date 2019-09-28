@@ -20,7 +20,7 @@ Welcome to the **Star16 Palette**. This is **15 Palettes**. I created palettes.
 | Light Red                      |5             |
 | Dark Red                       |6             |
 | Violet                         |7             |
-| Green **(+ Red + Yellow)**     |8             |
+| Green **(Red + Yellow)**       |8             |
 | Light Blue                     |9             |
 | Early Sun Orange               |10            |
 | Dog skin light brown           |11            |
