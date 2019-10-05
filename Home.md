@@ -4,7 +4,7 @@
 
 # Note
 
-Welcome to the **Star16 Palette**. This is **15 Palettes**. I created palettes.
+Welcome to the **Star16 Palette**. This is **16 Palettes**. I created palettes.
 
 ### Color Palettes List
 #
